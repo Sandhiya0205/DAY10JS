@@ -1,3 +1,54 @@
-<script>
+
+
+   <h3>
+
+   1. DOM (Document Object Model) is a tree-like structure of an HTML page that JavaScript can use to access, modify, add, or delete elements.
+
+   2. document.getElementById("id")
+document.getElementsByClassName("class")
+document.getElementsByTagName("tag")
+document.querySelector("selector")
+document.querySelectorAll("selector")
+
+
+3.Tt controls how an element is displayed on the page (visible, hidden, block, inline, etc.).
+
+4. How do you hide an element using JavaScript?
+element.style.display = "none";
+
+
+5️.How do you show an element using JavaScript?
+element.style.display = "block"; // or inline / flex depending on need
+
+6. How do you write a toggle function using if condition?
+function toggle() {
+  let el = document.getElementById("box");
+
+  if (el.style.display === "none") {
+    el.style.display = "block";
+  } else {
+    el.style.display = "none";
+  }
+}
+7️. What value comes if display is not set initially?
+
+ "" (empty string)
+
+8️. Difference between display: none and visibility: hidden?
+
+display: none	Element is removed from layout
+visibility: hidden	Element is invisible but space remains
+
+9️. How do you write toggle using ternary operator?
+el.style.display = (el.style.display === "none") ? "block" : "none";
+
+
+10. Which is better: inline JavaScript or event listener?
+
+Event listeners are better
+Cleaner code
+Better separation (HTML + JS)
+Easier to maintain and reuse
+</h3>
+
     
-</script>
